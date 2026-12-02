@@ -1,0 +1,21 @@
+package chap1;
+
+public class OverflowExample {
+    public static void main(String[] args){
+        int x = 1000000;
+        int y = 1000000;
+
+        int iz = x * y;
+        long lz1 = (long) x * (long) y;
+        long lz2 = (long) (x*y);
+
+        System.out.println(iz);
+        System.out.println(lz1);
+        System.out.println(lz2);
+        System.out.println(Math.multiplyExact(x, y));
+
+        long x2 = 1000000L;
+        long y2 = 1000000L;
+        System.out.println(Math.multiplyExact(x2, y2));
+    }
+}

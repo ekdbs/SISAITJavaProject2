@@ -7,7 +7,7 @@ public class Q {
         int len = num_str.length();
         char[] chArr = num_str.toCharArray();
 
-        for(int i = 0; i < len; i++){
+        for (int i = 0; i < len; i++) {
             answer = answer + (chArr[i] - '0');
         }
 

@@ -1,0 +1,16 @@
+package chap2.p95;
+
+public class PersonExample {
+    public static void main(String[] args){
+        Person p1 = new Person("123456-1234567", "KyeBeak");
+
+        System.out.println(p1.nation);
+        System.out.println(p1.ssn);
+        System.out.println(p1.name);
+
+//        p1.nation = "USA";
+//        p1.ssn = "102938-1111111";
+
+        p1.name = "Lee";
+    }
+}

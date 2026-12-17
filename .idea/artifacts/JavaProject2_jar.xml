@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact name="JavaProject2:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/JavaProject2_jar</output-path>
+    <root id="root">
+      <element id="archive" name="JavaProject2.jar">
+        <element id="directory" name="META-INF">
+          <element id="file-copy" path="C:/app/user/product/21c/dbhomeXE/jdbc/lib/META-INF/MANIFEST.MF" />
+        </element>
+        <element id="module-output" name="JavaProject2" />
+      </element>
+    </root>
+  </artifact>
+</component>
